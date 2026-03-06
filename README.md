@@ -1,4 +1,4 @@
-# 🎩 Downing Street AI - 唐宁街10号
+# 🎩 Yes, Prime Minister - AI 唐宁街10号
 
 > *"The point is, Prime Minister..."*
 
@@ -19,8 +19,8 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/cyto/downing-street-ai.git
-cd downing-street-ai
+git clone https://github.com/cyto/ypm.git
+cd ypm
 # 安装依赖
 pip install -r requirements.txt
 # 启动内阁会议
